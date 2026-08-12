@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{D3FE37A5-4F8E-4A1E-B9B1-0FA5D2F0A1E7}</ProjectGuid>
+    <ProjectType>Delphi</ProjectType>
+    <Config Condition=" '$(Config)' == '' ">Debug</Config>
+    <Platform Condition=" '$(Platform)' == '' ">Win32</Platform>
+    <BaseName>Calculadora</BaseName>
+    <DCC_UnitSearchPath>.</DCC_UnitSearchPath>
+    <DCC_ExeOutput>$(Platform)\$(Config)\</DCC_ExeOutput>
+    <DCC_UnitOutput>$(Platform)\$(Config)\</DCC_UnitOutput>
+    <DCC_UnitSearchPath>.</DCC_UnitSearchPath>
+    <DCC_Define>DEBUG</DCC_Define>
+    <DCC_UsePackages>false</DCC_UsePackages>
+  </PropertyGroup>
+  <ItemGroup>
+    <DelphiCompile Include="Unit1.pas" />
+  </ItemGroup>
+  <ItemGroup>
+    <DelphiForm Include="Unit1.dfm" />
+  </ItemGroup>
+  <ItemGroup>
+    <DelphiPackage Include="Vcl" />
+  </ItemGroup>
+</Project>
